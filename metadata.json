@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "Real-time web chat workspace with channels, direct messaging, live presence, and Google authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
